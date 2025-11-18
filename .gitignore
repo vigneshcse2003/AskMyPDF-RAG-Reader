@@ -1,0 +1,7 @@
+.env
+
+#venv
+/llm_rag
+/Gen_Ai_project.egg-info
+/python==3.8
+/research
